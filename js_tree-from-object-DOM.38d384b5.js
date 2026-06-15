@@ -1,0 +1,2 @@
+"use strict";function _type_of(e){return e&&"u">typeof Symbol&&e.constructor===Symbol?"symbol":typeof e}var food={Drink:{Wine:{},Schnaps:{}},Fruit:{Red:{Cherry:{},Strawberry:{}},Yellow:{Banana:{},Pineapple:{}}}},tree=document.querySelector("#tree");function createTree(e,t){if(t&&(void 0===t?"undefined":_type_of(t))==="object"){var r=document.createElement("ul");for(var n in t){var o=document.createElement("li");o.textContent=n,createTree(o,t[n]),r.append(o)}r.children.length>0&&e.append(r)}}createTree(tree,food);
+//# sourceMappingURL=js_tree-from-object-DOM.38d384b5.js.map
